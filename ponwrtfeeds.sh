@@ -6,7 +6,8 @@ src-git nikki https://github.com/nikkinikki-org/OpenWrt-nikki.git;main
 
 EOF
 
-git clone https://github.com/luanmuc/luci-app-airoha-npu.git package/luci-app-airoha-npu
+#git clone https://github.com/luanmuc/luci-app-airoha-npu.git package/luci-app-airoha-npu
+git clone https://github.com/Enceka/luci-app-airoha-npu.git package/luci-app-airoha-npu
 
 ################################
 ./scripts/feeds update -a
