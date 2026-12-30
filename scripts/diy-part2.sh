@@ -43,3 +43,12 @@ CONFIG_PACKAGE_luci-app-eqos-mtk=y
 CONFIG_PACKAGE_luci-i18n-eqos-mtk-zh-cn=y
 
 EOF
+
+cat <<EOF >> .config
+CONFIG_PACKAGE_luci-app-nikki=y
+CONFIG_PACKAGE_kmod-dummy=y
+
+CONFIG_PACKAGE_kmod-ifb=y
+EOF
+sed -i 's/+mihomo//' feeds/nikki/nikki/Makefile
+sed -i 's/+yq//' feeds/nikki/nikki/Makefile
