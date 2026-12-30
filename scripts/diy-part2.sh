@@ -47,7 +47,7 @@ EOF
 cat <<EOF >> .config
 CONFIG_PACKAGE_luci-app-nikki=y
 CONFIG_PACKAGE_kmod-dummy=y
-
+CONFIG_PACKAGE_ip-full=y
 CONFIG_PACKAGE_kmod-ifb=y
 EOF
 sed -i 's/+mihomo//' feeds/nikki/nikki/Makefile
