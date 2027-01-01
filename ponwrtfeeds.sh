@@ -51,7 +51,7 @@ EOF
 sed -i 's/+mihomo//' feeds/nikki/nikki/Makefile
 sed -i 's/+yq//' feeds/nikki/nikki/Makefile
 
-for i in kmod-airoha-xpon kmod-airoha-pon-frontend airoha-pond airoha-ponctl airoha-pon-debug luci-app-pon
+for i in luci-app-pon
 do
   echo "CONFIG_PACKAGE_$i=y" >> .config
 done
